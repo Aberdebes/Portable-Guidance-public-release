@@ -1,0 +1,14 @@
+Deliberately inadequate baseline
+PASS | valid file | observed (2, Decimal('7.0')) | expected (2, Decimal('7.0'))
+FAIL | malformed value | observed (1, Decimal('4.5')) | expected None
+FAIL | duplicate ID | observed (1, Decimal('4.5')) | expected None
+PASS | empty file | observed None | expected None
+2/4 assertions passed
+
+Corrected candidate
+PASS | valid file | observed (2, Decimal('7.0')) | expected (2, Decimal('7.0'))
+PASS | malformed value | observed None | expected None
+PASS | duplicate ID | observed None | expected None
+PASS | empty file | observed None | expected None
+4/4 assertions passed
+
